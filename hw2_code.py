@@ -1,21 +1,3 @@
-"""
-hw2_functions.py
-
-NEW functions written for Homework Assignment 2 (ASVAR, Fall 2026):
-impulse responses and forecast error variance decompositions in
-Bjørnland's (2009) structural VAR for Sweden.
-
-Course functions (IRF, FEVD, FEVD_irf, VARlsExog, vec) are imported from the
-course master file s_master.py and are not part of this submission.
-
-Variable ordering (Bjørnland, eq. 1):  x_t = (i*_t, y_t, pi_t, i_t, De_t)'
-    index 0: rfor    foreign interest rate
-    index 1: lgdp    100 x log real GDP
-    index 2: pi      CPI inflation
-    index 3: rdom    domestic interest rate            <- monetary policy shock
-    index 4: dlrexc  100 x change in log real exchange rate <- exchange rate shock
-"""
-
 import random
 
 import numpy as np
